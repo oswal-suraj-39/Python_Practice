@@ -1,4 +1,6 @@
-# 
+# Write a Python GUI program to create a label 
+# and change the label font style (font name, bold, size). 
+# Specify separate check button for each style.
 
 from tkinter import *
 
