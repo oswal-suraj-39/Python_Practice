@@ -6,7 +6,10 @@ from tkinter import messagebox
 top = Tk()
 top.geometry("400x300")
 
-button = Button(top, text="Click Me")
+def show_alert():
+    messagebox.showwarning("Alert", "Warning!")
+
+button = Button(top, text="Click Me", command=show_alert)
 button.pack(pady=20)
 
 top.mainloop()
